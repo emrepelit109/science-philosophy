@@ -2,6 +2,8 @@
 
 Kaynak: https://emrepelit7337.blogspot.com
 
+- [The Mystery of Creation: Is Divine Justice Limited to What We Can See?](./the-mystery-of-creation-is-divine-justice-limited-to-what-we-can-see-50490452.html) — 2026-11-30
+- [Yaratılışın Gizemi: İlahi Adalet Görebildiklerimizle Mi Sınırlı?](./yaratılışın-gizemi-ilahi-adalet-görebildiklerimizle-mi-sınırlı-27237491.html) — 2026-11-30
 - [The Most Practical Way for a Human to Understand the Creator](./the-most-practical-way-for-a-human-to-understand-the-creator-74378326.html) — 2026-11-23
 - [İnsanın Yaratıcı’yı Anlamak İçin En Pratik Yolu](./insanın-yaratıcıyı-anlamak-için-en-pratik-yolu-66606425.html) — 2026-11-23
 - [The Fundamental Difference Between a QPU and the Heart](./the-fundamental-difference-between-a-qpu-and-the-heart-60549163.html) — 2026-11-19
