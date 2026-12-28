@@ -2,6 +2,10 @@
 
 Kaynak: https://emrepelit7337.blogspot.com
 
+- [Phrenologie: Ein Irrglaube oder hat jede Region des Gehirns eine eigene Funktion?](./phrenologie-ein-irrglaube-oder-hat-jede-region-des-gehirns-eine-eigene-funktion-75942469.html) — 2026-12-28
+- [Frenología: ¿Una falacia o cada región del cerebro tiene una función distinta?](./frenología-una-falacia-o-cada-región-del-cerebro-tiene-una-función-distinta-14448049.html) — 2026-12-28
+- [Phrenology: Pseudoscience, or Does Each Region of the Brain Have a Distinct Function?](./phrenology-pseudoscience-or-does-each-region-of-the-brain-have-a-distinct-function-63220511.html) — 2026-12-28
+- [Frenoloji: Safsata mı yoksa Beynin Her Bölgesinin Ayrı İşlevi mi Var?](./frenoloji-safsata-mı-yoksa-beynin-her-bölgesinin-ayrı-işlevi-mi-var-22038244.html) — 2026-12-28
 - [It Is a Fact That Matter Is Merely a Hallucination, but What We Should Put in Place of Matter Is Somewhat Up to the Individual](./it-is-a-fact-that-matter-is-merely-a-hallucination-but-what-we-should-put-in-place-of-matter-is-some-33764923.html) — 2026-12-18
 - [Maddenin Sadece bir Halüsinasyon Olduğu bir Gerçek ama Maddenin Yerine Koymamız Gereken Şeyin Ne Olduğu Biraz Kişiye Kalmış](./maddenin-sadece-bir-halüsinasyon-olduğu-bir-gerçek-ama-maddenin-yerine-koymamız-gereken-şeyin-ne-old-18168306.html) — 2026-12-17
 - [The Mystery of Creation: Is Divine Justice Limited to What We Can See?](./the-mystery-of-creation-is-divine-justice-limited-to-what-we-can-see-50490452.html) — 2026-11-30
