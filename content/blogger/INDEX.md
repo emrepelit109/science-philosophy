@@ -2,6 +2,7 @@
 
 Kaynak: https://emrepelit7337.blogspot.com
 
+- [Allah’ın Bu Dünya’yı Yaratma Amacı Nedir ve Neden Kuran’da Cennet-Cehennem’den Bahsedilmiştir](./allahın-bu-dünyayı-yaratma-amacı-nedir-ve-neden-kuranda-cennet-cehennemden-bahsedilmiştir-14464003.html) — 2027-01-01
 - [Phrenologie: Ein Irrglaube oder hat jede Region des Gehirns eine eigene Funktion?](./phrenologie-ein-irrglaube-oder-hat-jede-region-des-gehirns-eine-eigene-funktion-75942469.html) — 2026-12-28
 - [Frenología: ¿Una falacia o cada región del cerebro tiene una función distinta?](./frenología-una-falacia-o-cada-región-del-cerebro-tiene-una-función-distinta-14448049.html) — 2026-12-28
 - [Phrenology: Pseudoscience, or Does Each Region of the Brain Have a Distinct Function?](./phrenology-pseudoscience-or-does-each-region-of-the-brain-have-a-distinct-function-63220511.html) — 2026-12-28
